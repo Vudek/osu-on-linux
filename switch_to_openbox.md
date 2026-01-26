@@ -36,6 +36,6 @@ wget https://raw.githubusercontent.com/Vudek/osu-on-linux/refs/heads/main/newdot
 
 DEMO:
 
-![](https://vudek.s-ul.eu/h0jYTggK.gif)
+![](https://vudek.s-ul.eu/jgql2oT1)
 
 ### Ensure to relog to DE to apply changes!
